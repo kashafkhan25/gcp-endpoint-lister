@@ -1,0 +1,26 @@
+# Build output
+*.exe
+*.out
+a.out
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+
+# CMake
+CMakeLists.txt.user
+cmake-build-*/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (never commit)
+*.json
+!*.json.example
+credentials/
